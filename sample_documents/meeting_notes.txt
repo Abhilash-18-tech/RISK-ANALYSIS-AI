@@ -1,0 +1,6 @@
+Project meeting notes - 2027-01-16
+
+Security approval remains unresolved and is blocking deployment.
+The team has not decided whether customer identifiers must be redacted in exported reports.
+No person was assigned to obtain the security approval during this meeting.
+The project manager will review the dependency status at the next project meeting.

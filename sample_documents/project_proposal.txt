@@ -1,0 +1,8 @@
+Project Proposal: Atlas Customer Reporting Platform
+
+Goal: Deliver a customer reporting platform that gives account teams timely, reliable summaries of customer activity.
+Objectives: Provide searchable customer reports, reduce manual monthly reporting, and give account teams a consistent view of delivery metrics.
+Deliverables: A reporting API, a customer dashboard, and an administrator guide.
+Milestone: The prototype review is planned for 2027-01-20.
+Target release: The proposal targets release on 2027-01-31.
+Team responsibilities: The project manager coordinates delivery. The engineering team builds the reporting API and dashboard.

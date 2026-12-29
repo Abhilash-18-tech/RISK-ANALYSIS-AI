@@ -1,0 +1,6 @@
+Software Requirements Specification: Atlas Customer Reporting Platform
+
+The system shall provide searchable customer activity reports and role-based access for account teams.
+The system shall export monthly summaries in CSV format.
+The SRS identifies 2027-02-15 as the expected production launch date.
+The engineering owner for the customer data integration is not identified in this specification.

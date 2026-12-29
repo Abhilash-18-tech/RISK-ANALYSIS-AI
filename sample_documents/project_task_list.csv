@@ -1,0 +1,5 @@
+task_id,task,owner,due_date,status,depends_on
+T-01,Security approval,,,blocked,
+T-02,API integration,,2027-01-25,not started,T-01
+T-03,Data migration,Lee,2027-01-10,in progress,Vendor Sandbox credentials
+T-04,Customer dashboard,Sam,2027-01-31,not started,T-02

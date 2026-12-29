@@ -1,0 +1,5 @@
+Atlas Project Overview
+
+The team is delivering a customer reporting platform. The current schedule has a dependency approval milestone that could be delayed by two weeks.
+
+The project manager is tracking schedule, budget, and delivery risks. Each risk needs an impact, an owner, and a mitigation action.
